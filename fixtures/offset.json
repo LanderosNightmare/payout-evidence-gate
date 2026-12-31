@@ -1,0 +1,8 @@
+{
+  "currency":"USD", "opening":"7900", "closing":"7900",
+  "journal":[
+    {"kind":"sale","ref":"L1","currency":"USD","minor":"2350"},
+    {"kind":"withdrawal","ref":"L2","currency":"USD","minor":"2350"}
+  ],
+  "statement":[]
+}
