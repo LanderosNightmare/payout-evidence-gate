@@ -1,0 +1,24 @@
+{
+  "currency": "MXN", "opening": "2500", "closing": "32225",
+  "journal": [
+    {"kind":"invoice","ref":"I1","currency":"MXN","minor":"32000"},
+    {"kind":"refund","ref":"R1","sale":"S1","currency":"MXN","minor":"1500"},
+    {"kind":"deposit","ref":"D1","currency":"MXN","minor":"7000"},
+    {"kind":"withdrawal","ref":"W1","currency":"MXN","minor":"4000"},
+    {"kind":"sale","ref":"S1","currency":"MXN","minor":"32000"},
+    {"kind":"sale","ref":"S1","currency":"MXN","minor":"32000"},
+    {"kind":"fee","ref":"F1","currency":"MXN","minor":"675"},
+    {"kind":"cost","ref":"C1","currency":"MXN","minor":"2100"},
+    {"kind":"refund","ref":"R2","sale":"S1","currency":"MXN","minor":"1000"}
+  ],
+  "statement": [
+    {"ref":"D1","direction":"in","currency":"MXN","minor":"7000"},
+    {"ref":"S1","direction":"in","currency":"MXN","minor":"32000"},
+    {"ref":"R2","direction":"out","currency":"MXN","minor":"1000"},
+    {"ref":"R1","direction":"out","currency":"MXN","minor":"1500"},
+    {"ref":"F1","direction":"out","currency":"MXN","minor":"675"},
+    {"ref":"C1","direction":"out","currency":"MXN","minor":"2100"},
+    {"ref":"F1","direction":"out","currency":"MXN","minor":"675"},
+    {"ref":"W1","direction":"out","currency":"MXN","minor":"4000"}
+  ]
+}

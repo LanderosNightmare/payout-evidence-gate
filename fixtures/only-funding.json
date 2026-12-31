@@ -1,0 +1,9 @@
+{
+  "currency": "USD", "opening": "0", "closing": "6300",
+  "journal": [
+    {"kind":"deposit","ref":"D1","currency":"USD","minor":"6300"},
+    {"kind":"pool","ref":"P1","currency":"USD","minor":"82500"},
+    {"kind":"promised","ref":"N1","currency":"USD","minor":"7000"}
+  ],
+  "statement": [{"ref":"D1","direction":"in","currency":"USD","minor":"6300"}]
+}
