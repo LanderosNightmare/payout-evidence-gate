@@ -1,0 +1,130 @@
+{
+  "only-funding": {
+    "inputSha256": "ba970e9c2954a1108f0515d95cd0bcee730a91d4cc18efef4f3e76c0b5b1efd4",
+    "decision": {
+      "status": "RECONCILED",
+      "currency": "USD",
+      "observations": 2,
+      "retries": 0,
+      "bankRetries": 0,
+      "rows": 1,
+      "byKind": {
+        "deposit": "6300",
+        "withdrawal": "0",
+        "sale": "0",
+        "refund": "0",
+        "fee": "0",
+        "cost": "0"
+      },
+      "changeMinor": "6300",
+      "ownerNetMinor": "6300",
+      "operatingMinor": "0",
+      "evidence": [
+        {
+          "rule": "boundary",
+          "objectId": "sha256-26cde2567ab9cf9c71d30f80ff171a01f315f38a8a64104307dc9af6184fad2f",
+          "bundleSha256": "sha256-e4529444c35a18d5679d05aca5ce2aaa92918028e415d07d72960eac4987c835"
+        },
+        {
+          "rule": "pipeline",
+          "objectId": "sha256-3daff75ee50b935ac3015d2b77216297d897c62a763caebf9b9e84cf82eb2612",
+          "bundleSha256": "sha256-4c8bcb9fbb2ca8c29e3ddaeec9d7b97da92c0a48048fbfff1e20cb2597b1b880"
+        },
+        {
+          "rule": "precision",
+          "objectId": "sha256-8e0c39c3c0ec16f174691adcc2b3476b842e714263d61419ce830e800c788585",
+          "bundleSha256": "sha256-d23d7e3a78927292737fe6dfbef40813502536fc15600d5963e75983524d1a51"
+        },
+        {
+          "rule": "match",
+          "objectId": "sha256-bafb7c6f3a3bb5b907d4d9b6e13f2cb6e2c486366c8e710d9ba0b1b4d8dea258",
+          "bundleSha256": "sha256-3a7380e88e20d3c1deb9dbb9ed863f0993cd42e6db68fc05671a31290fa09a12"
+        },
+        {
+          "rule": "reversal",
+          "objectId": "sha256-79ab441b3f615782382ebb4135e1f41852d94f0a8ae7c219393e0842b92d7b33",
+          "bundleSha256": "sha256-f43d8ade24297ca69cc99da411b3cccbff5e759f09c2b49b4771b8e503500a79"
+        },
+        {
+          "rule": "outcome",
+          "objectId": "sha256-988d92c2b6cf5c5b19706def6f03dd0d9e0ced45aaef658eb5c1a288e142741c",
+          "bundleSha256": "sha256-66ee22d23c0b764e52e29fbeac82f60fdbbdad4a063e6e7f37dfdafc9be3f992"
+        }
+      ]
+    }
+  },
+  "paid": {
+    "inputSha256": "a42636e5cede91dfca33fd2f4c31ca77a5a0a67f485c7a736f85d565b2de9b8f",
+    "decision": {
+      "status": "RECONCILED",
+      "currency": "MXN",
+      "observations": 1,
+      "retries": 1,
+      "bankRetries": 1,
+      "rows": 7,
+      "byKind": {
+        "deposit": "7000",
+        "withdrawal": "4000",
+        "sale": "32000",
+        "refund": "2500",
+        "fee": "675",
+        "cost": "2100"
+      },
+      "changeMinor": "29725",
+      "ownerNetMinor": "3000",
+      "operatingMinor": "26725",
+      "evidence": [
+        {
+          "rule": "boundary",
+          "objectId": "sha256-26cde2567ab9cf9c71d30f80ff171a01f315f38a8a64104307dc9af6184fad2f",
+          "bundleSha256": "sha256-e4529444c35a18d5679d05aca5ce2aaa92918028e415d07d72960eac4987c835"
+        },
+        {
+          "rule": "pipeline",
+          "objectId": "sha256-3daff75ee50b935ac3015d2b77216297d897c62a763caebf9b9e84cf82eb2612",
+          "bundleSha256": "sha256-4c8bcb9fbb2ca8c29e3ddaeec9d7b97da92c0a48048fbfff1e20cb2597b1b880"
+        },
+        {
+          "rule": "precision",
+          "objectId": "sha256-8e0c39c3c0ec16f174691adcc2b3476b842e714263d61419ce830e800c788585",
+          "bundleSha256": "sha256-d23d7e3a78927292737fe6dfbef40813502536fc15600d5963e75983524d1a51"
+        },
+        {
+          "rule": "match",
+          "objectId": "sha256-bafb7c6f3a3bb5b907d4d9b6e13f2cb6e2c486366c8e710d9ba0b1b4d8dea258",
+          "bundleSha256": "sha256-3a7380e88e20d3c1deb9dbb9ed863f0993cd42e6db68fc05671a31290fa09a12"
+        },
+        {
+          "rule": "reversal",
+          "objectId": "sha256-79ab441b3f615782382ebb4135e1f41852d94f0a8ae7c219393e0842b92d7b33",
+          "bundleSha256": "sha256-f43d8ade24297ca69cc99da411b3cccbff5e759f09c2b49b4771b8e503500a79"
+        },
+        {
+          "rule": "outcome",
+          "objectId": "sha256-988d92c2b6cf5c5b19706def6f03dd0d9e0ced45aaef658eb5c1a288e142741c",
+          "bundleSha256": "sha256-66ee22d23c0b764e52e29fbeac82f60fdbbdad4a063e6e7f37dfdafc9be3f992"
+        }
+      ]
+    }
+  },
+  "offset": {
+    "inputSha256": "640c259fc0baa7ddde26cedf762528c2ffb8dd182f47d1673692ee3626dc9652",
+    "decision": {
+      "status": "HOLD",
+      "reason": "MISSING_ROW",
+      "rule": "match",
+      "evidence": [
+        {
+          "rule": "match",
+          "objectId": "sha256-bafb7c6f3a3bb5b907d4d9b6e13f2cb6e2c486366c8e710d9ba0b1b4d8dea258",
+          "bundleSha256": "sha256-3a7380e88e20d3c1deb9dbb9ed863f0993cd42e6db68fc05671a31290fa09a12"
+        },
+        {
+          "rule": "outcome",
+          "objectId": "sha256-988d92c2b6cf5c5b19706def6f03dd0d9e0ced45aaef658eb5c1a288e142741c",
+          "bundleSha256": "sha256-66ee22d23c0b764e52e29fbeac82f60fdbbdad4a063e6e7f37dfdafc9be3f992"
+        }
+      ]
+    }
+  }
+}

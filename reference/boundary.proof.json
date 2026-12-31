@@ -1,0 +1,22 @@
+{
+  "verify": {
+    "ok": true,
+    "version": "knolo-receipt-bundle-v1",
+    "type": "openclaw-knolo-query-v1",
+    "receiptId": "qr_d1ba5316cc5641dbb612d06b",
+    "byteSha256": "da1738ebf0671971c7fdb4baba57fa1b51ead88c4d997e839531ec73da5db26d",
+    "stateRoot": "sha256-848bdb225a8d172527126c977f9c82e05c6ea7cfb5741612627bb151c66cb09d",
+    "principal": "box:reader",
+    "redactedCaller": false,
+    "integrity": "record-and-replay",
+    "decision": "allow"
+  },
+  "cite": {
+    "version": "knolo-verified-answer-v1",
+    "bundleSha256": "sha256-e4529444c35a18d5679d05aca5ce2aaa92918028e415d07d72960eac4987c835",
+    "pack": {
+      "byteSha256": "da1738ebf0671971c7fdb4baba57fa1b51ead88c4d997e839531ec73da5db26d",
+      "stateRoot": "sha256-848bdb225a8d172527126c977f9c82e05c6ea7cfb5741612627bb151c66cb09d"
+    }
+  }
+}
